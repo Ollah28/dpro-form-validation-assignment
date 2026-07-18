@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DIC Cafe | Contact</title>
+    <link href="css/normalize.css" rel="stylesheet">
+    <link href="css/contact_validation.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+    <script src="javascripts/validation.js" defer></script>
+  </head>
+  <body>
+    <main class="section_inner">
+      <div class="section_title">
+        <h1>CONTACT</h1>
+        <p>Contact Us</p>
+      </div>
+
+      <form action="#" id="form" method="post" novalidate>
+        <table class="contact">
+          <tbody>
+            <tr class="contact_line">
+              <th class="contact_sign" scope="row"><label for="name">Name</label></th>
+              <td class="contact_input"><input id="name" name="name" type="text"></td>
+            </tr>
+            <tr class="contact_line">
+              <th class="contact_sign" scope="row"><label for="email">Email</label></th>
+              <td class="contact_input"><input id="email" name="email" type="email"></td>
+            </tr>
+            <tr class="contact_line confirmation_row">
+              <th class="contact_sign" scope="row"><label for="email_confirm">Email (confirmation)</label></th>
+              <td class="contact_input confirmation_cell">
+                <input id="email_confirm" name="email_confirm" type="email" aria-describedby="email-error">
+                <p id="email-error" class="validation_message" aria-live="polite"></p>
+              </td>
+            </tr>
+            <tr class="contact_content">
+              <th class="contact_sign" scope="row"><label for="content">Contents</label></th>
+              <td class="contact_input"><textarea id="content" name="content"></textarea></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="contact_btn_area">
+          <button class="contact_btn reset_btn" type="reset">Reset</button>
+          <button class="contact_btn submit_btn" type="submit">Send</button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>

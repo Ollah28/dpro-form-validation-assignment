@@ -1,0 +1,159 @@
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100%;
+  color: #251e19;
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.section_inner {
+  width: min(1000px, 80%);
+  margin: 0 auto;
+  padding: 70px 0 40px;
+}
+
+.section_title {
+  margin-bottom: 50px;
+  font-family: "Noto Serif JP", serif;
+  text-align: center;
+}
+
+.section_title h1 {
+  margin: 0;
+  color: #42210b;
+  font-size: 2.4rem;
+  letter-spacing: .12em;
+}
+
+.section_title p {
+  margin: 8px 0 0;
+  letter-spacing: .08em;
+}
+
+.contact {
+  width: 100%;
+  margin-bottom: 30px;
+  border-collapse: collapse;
+}
+
+.contact_line {
+  min-height: 58px;
+}
+
+.contact_sign {
+  width: 25%;
+  border: 1px solid #beb9b7;
+  padding: 0 20px;
+  background: #beb9b7;
+  text-align: left;
+}
+
+.contact_input {
+  width: 75%;
+  border: 1px solid #beb9b7;
+  padding: 0;
+  background: #fff;
+  transition: background-color .2s ease;
+}
+
+.contact_input input,
+.contact_input textarea {
+  width: 100%;
+  border: 0;
+  padding: 14px;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  outline-offset: -2px;
+}
+
+.contact_input input {
+  min-height: 56px;
+}
+
+.contact_content {
+  height: 140px;
+}
+
+.contact_input textarea {
+  height: 140px;
+  resize: vertical;
+}
+
+.confirmation_cell.is_invalid {
+  background-color: rgba(230, 169, 171, .5);
+}
+
+.validation_message {
+  min-height: 0;
+  margin: 0;
+  padding: 0 14px;
+  color: #d14539;
+  font-weight: 700;
+  line-height: 0;
+  opacity: 0;
+  transition: opacity .2s ease, line-height .2s ease, padding .2s ease;
+}
+
+.confirmation_cell.is_invalid .validation_message {
+  padding-bottom: 12px;
+  line-height: 1.4;
+  opacity: 1;
+}
+
+.contact_btn_area {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+  gap: 12px;
+}
+
+.contact_btn {
+  min-width: 110px;
+  border: 0;
+  border-radius: 5px;
+  padding: 12px 22px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.submit_btn {
+  color: #fff;
+  background: #9852a5;
+}
+
+.reset_btn {
+  background: #e6e6e6;
+}
+
+.contact_btn:hover,
+.contact_btn:focus-visible {
+  filter: brightness(.92);
+}
+
+@media (max-width: 650px) {
+  .section_inner {
+    width: 92%;
+    padding-top: 45px;
+  }
+
+  .contact,
+  .contact tbody,
+  .contact tr,
+  .contact th,
+  .contact td {
+    display: block;
+    width: 100%;
+  }
+
+  .contact_sign {
+    padding: 10px 14px;
+  }
+
+  .contact_input {
+    margin-bottom: 12px;
+  }
+}
